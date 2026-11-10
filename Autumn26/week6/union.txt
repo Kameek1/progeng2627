@@ -1,0 +1,10 @@
+grapes
+apples
+blueberries
+watermelons
+pears
+lemons
+blackberries
+watermelons
+apples
+strawberries
